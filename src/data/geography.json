@@ -1,0 +1,49 @@
+{
+  "state": {
+    "id": "andhra-pradesh",
+    "name": "Andhra Pradesh",
+    "overview": "On India’s southeast coast, Andhra Pradesh stretches from the Eastern Ghats to the Bay of Bengal."
+  },
+  "areas": [
+    {
+      "id": "visakhapatnam",
+      "overview": "A coastal district centred on the port city of Visakhapatnam, between the Eastern Ghats and the Bay of Bengal.",
+      "seats": [
+        "bheemili",
+        "visakhapatnam-east",
+        "visakhapatnam-south",
+        "visakhapatnam-north",
+        "visakhapatnam-west",
+        "gajuwaka",
+        "pendurthi"
+      ]
+    },
+    {
+      "id": "guntur",
+      "overview": "Explore the city of Guntur and surrounding communities in the Krishna delta.",
+      "seats": [
+        "guntur-east",
+        "guntur-west",
+        "tadikonda",
+        "mangalagiri",
+        "ponnur",
+        "tenali",
+        "prathipadu"
+      ]
+    },
+    {
+      "id": "ntr",
+      "overview": "This district on the Krishna River includes Vijayawada and the surrounding towns and villages.",
+      "seats": [
+        "vijayawada-east",
+        "vijayawada-west",
+        "vijayawada-central",
+        "tiruvuru",
+        "mylavaram",
+        "nandigama",
+        "jaggayyapeta"
+      ]
+    }
+  ],
+  "additionalDistricts": { "pendurthi": ["anakapalli"] }
+}
